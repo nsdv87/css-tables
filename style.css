@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+/* ===== ПЕРША ТАБЛИЦЯ ===== */
+.table-basic {
+    width: 70%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.table-basic caption {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.table-basic th,
+.table-basic td {
+    border: 1px solid orange;
+    padding: 7px;
+}
+
+.table-basic th {
+    height: 50px;
+    background: linear-gradient(to right, #ff9800, #ffc107);
+    color: white;
+    text-align: center;
+}
+
+.table-basic td {
+    text-align: left;
+    vertical-align: middle;
+}
+
+.table-basic tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table-basic tbody tr:hover {
+    background-color: #ffe0b2;
+}
+
+/* ===== ДРУГА ТАБЛИЦЯ З ФОНОВИМ ЗОБРАЖЕННЯМ ===== */
+.table-image {
+    width: 60%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-image: url("images/table-bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.table-image caption {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.table-image th,
+.table-image td {
+    border: 1px solid #333;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.table-image th {
+    background: linear-gradient(to right, #2196f3, #21cbf3);
+    color: white;
+    text-align: center;
+}
+
+.table-image tbody tr:hover {
+    background-color: rgba(200, 230, 255, 0.8);
+}
